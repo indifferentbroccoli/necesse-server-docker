@@ -1,0 +1,16 @@
+---
+services:
+  necesse:
+    platform: linux/amd64
+    image: indifferentbroccoli/necesse-server-docker
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+    container_name: necesse
+    stop_grace_period: 45s
+    ports:
+      - 14159:14159/udp
+    env_file:
+      - .env
+    volumes:
+      - ./necesse:/home/steam/necesse

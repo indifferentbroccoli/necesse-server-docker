@@ -22,9 +22,9 @@ A Docker container for running a Necesse dedicated server. Server files are down
 
 | Resource | Minimum | Recommended |
 |----------|---------|-------------|
-| CPU      | 2cores  | 6+cores     |
+| CPU      | 2cores  | 4+cores     |
 | RAM      | 4GB     | 8+GB        |
-| Storage  | 5GB     | 10+GB       |
+| Storage  | 15GB    | 25+GB       |
 
 ## How to use
 
